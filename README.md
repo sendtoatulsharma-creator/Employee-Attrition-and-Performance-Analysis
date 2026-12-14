@@ -221,8 +221,7 @@ Users can navigate from department-level analysis to detailed employee records u
 
 **Dashboard Screenshot:**
 
-<!-- HINT: Upload your Employee Details screenshot into the Screenshot folder on GitHub. -->
-<img width="1300" height="726" alt="Employee_Details.png" src="https://github.com/user-attachments/assets/94c52ba8-bf02-4a6a-9e0b-eadee740c548" />
+<img width="1298" height="728" alt="Employee_Details png" src="https://github.com/user-attachments/assets/447e3da3-398d-46d4-9e2f-125a6579867b" />
 
 ---
 
