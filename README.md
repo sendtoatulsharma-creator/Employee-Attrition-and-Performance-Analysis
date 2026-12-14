@@ -110,6 +110,22 @@ Key activities included:
 
 The project contains four interactive dashboard pages.
 
+### Home Page: Employee Workforce Analytics
+
+**KPI Cards:**
+Total Employees
+Attrition Rate
+Environment
+Manager Rating
+
+**Explore The Report**
+Overview 
+Workforce Demographics 
+Performance & Retention 
+Employee Details 
+
+<img width="1300" height="726" alt="Home png" src="https://github.com/user-attachments/assets/94c52ba8-bf02-4a6a-9e0b-eadee740c548" />
+
 ### 1. HR Overview Dashboard
 
 Provides a high-level summary of the employee workforce and attrition situation.
