@@ -197,8 +197,7 @@ Examines employee performance indicators and job-related factors associated with
 
 **Dashboard Screenshot:**
 
-<!-- HINT: Upload your Performance and Retention screenshot into the Screenshot folder on GitHub. -->
-<img width="1300" height="726" alt="Performance_Retention.png" src="https://github.com/user-attachments/assets/94c52ba8-bf02-4a6a-9e0b-eadee740c548" />
+<img width="1298" height="730" alt="Performance_Retention png" src="https://github.com/user-attachments/assets/c8629a9e-c890-4f29-82ba-1ae0fff9c48d" />
 
 ### 4. Employee Details and Workforce Insights Dashboard
 
