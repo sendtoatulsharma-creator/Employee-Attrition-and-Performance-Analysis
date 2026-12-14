@@ -1,1 +1,33 @@
+# Employee Attrition and Performance Analysis
 
+## Project Overview
+This project analyzes employee attrition and performance using an interactive Power BI dashboard. It helps identify why employees leave, which departments and roles are most affected, and how performance relates to attrition.
+
+## Project Demonstration Video
+The complete demonstration of the Employee Attrition and Performance Analysis Power BI dashboard is available below.
+
+[Watch Project Demonstration Video](https://drive.google.com/file/d/1xhqzjxwYLQCCptfglFZWeIVbqibtmBDB/view?usp=sharing)
+
+**Platform:** Google Drive
+**Access:** Anyone with the link can view the video.
+
+The demonstration covers all four dashboard pages, interactive slicers, navigation, visualizations, and employee-level drill-through functionality.
+
+## Dashboard Screenshots
+![Dashboard Page 1](Screenshots/dashboard-1.png)
+![Dashboard Page 2](Screenshots/dashboard-2.png)
+![Dashboard Page 3](Screenshots/dashboard-3.png)
+![Dashboard Page 4](Screenshots/dashboard-4.png)
+
+## Dataset
+The dataset is available in `Dataset.zip` in this repository, or you can [download it from Google Drive](https://drive.google.com/file/d/1grpJxeSVRuj6BqUvqt7N0CqqF0BSfYYA/view?usp=drive_link).
+
+## Tools Used
+- Power BI
+- Excel
+
+## Repository Contents
+- `Dashboard Employee Attrition an...` : Power BI dashboard file
+- `Dataset.zip` : Dataset used in the analysis
+- `Screenshots/` : Dashboard screenshots
+- `README.md` : Project documentation
