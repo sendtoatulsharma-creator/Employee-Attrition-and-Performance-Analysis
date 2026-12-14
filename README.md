@@ -400,7 +400,7 @@ The project also provides practical experience in data cleaning, analytical thin
 
 Bachelor of Science in Information Technology (B.Sc. IT)
 
-GitHub Repository: [Employee Attrition and Performance Analysis]((https://github.com/sendtoatulsharma-creator/Employee-Attrition-and-Performance-Analysis))
+GitHub Repository: [Employee Attrition and Performance Analysis](https://github.com/sendtoatulsharma-creator/Employee-Attrition-and-Performance-Analysis))
 
 Project Provider: TCS iON
 
