@@ -134,7 +134,7 @@ Provides a high-level summary of the employee workforce and attrition situation.
 
 <!-- HINT: Upload your HR Overview screenshot into the Screenshot folder on GitHub. -->
 
-![HR Overview Dashboard](Screenshot/HR_Overview.png)
+![HR Overview Dashboard](Screenshot/110511.png)
 
 ### 2. Demographics and Attrition Dashboard
 
