@@ -124,7 +124,7 @@ Workforce Demographics
 Performance & Retention 
 Employee Details 
 
-<img width="1300" height="726" alt="Home.png" src="https://github.com/user-attachments/assets/94c52ba8-bf02-4a6a-9e0b-eadee740c548" />
+<img width="1300" height="731" alt="Home png" src="https://github.com/user-attachments/assets/79b5b7d4-29db-4325-8392-7318b5866e38" />
 
 ### 1. HR Overview Dashboard
 
