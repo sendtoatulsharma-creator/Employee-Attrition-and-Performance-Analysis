@@ -134,7 +134,6 @@ Provides a high-level summary of the employee workforce and attrition situation.
 
 <img width="1300" height="726" alt="HR_Overview png" src="https://github.com/user-attachments/assets/94c52ba8-bf02-4a6a-9e0b-eadee740c548" />
 
-
 ### 2. Demographics and Attrition Dashboard
 
 Focuses on employee demographics and attrition patterns across different workforce categories.
@@ -160,7 +159,7 @@ Focuses on employee demographics and attrition patterns across different workfor
 
 <!-- HINT: Upload your Demographics and Attrition screenshot into the Screenshot folder on GitHub. -->
 
-![Demographics and Attrition Dashboard](Screenshot/Demographics_Attrition.png)
+![Demographics and Attrition Dashboard](Demographics_Attrition.png.png")
 
 ### 3. Performance and Retention Dashboard
 
