@@ -158,8 +158,7 @@ Focuses on employee demographics and attrition patterns across different workfor
 **Dashboard Screenshot:**
 
 <!-- HINT: Upload your Demographics and Attrition screenshot into the Screenshot folder on GitHub. -->
-
-![Demographics and Attrition Dashboard](Demographics_Attrition.png.png")
+<img width="1300" height="726" alt="Demographics_Attrition.png.png" src="https://github.com/user-attachments/assets/94c52ba8-bf02-4a6a-9e0b-eadee740c548" />
 
 ### 3. Performance and Retention Dashboard
 
