@@ -133,7 +133,7 @@ Provides a high-level summary of the employee workforce and attrition situation.
 **Dashboard Screenshot:**
 
 <img width="1300" height="726" alt="HR_Overview png" src="https://github.com/user-attachments/assets/94c52ba8-bf02-4a6a-9e0b-eadee740c548" />
-![HR Overview Dashboard](Screenshot\HR_Overview.png)
+
 
 ### 2. Demographics and Attrition Dashboard
 
