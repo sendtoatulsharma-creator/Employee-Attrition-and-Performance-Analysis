@@ -13,7 +13,7 @@ An interactive, multi-page HR analytics dashboard developed using Microsoft Powe
 - [Dataset Information](#dataset-information)
 - [Tools and Technologies](#tools-and-technologies)
 - [Dashboard Overview](#dashboard-overview)
-- [Interactive Features](#interactive-features)
+- [Interactive Dashboard Features](#interactive-dashboard-features)
 - [Key Analytical Findings](#key-analytical-findings)
 - [DAX Measures](#dax-measures)
 - [Testing and Validation](#testing-and-validation)
@@ -115,6 +115,7 @@ The project contains four interactive dashboard pages.
 Provides a high-level summary of the employee workforce and attrition situation.
 
 **Key Performance Indicators:**
+
 - Total Employees
 - Active Employees
 - Attrition Count
@@ -122,17 +123,25 @@ Provides a high-level summary of the employee workforce and attrition situation.
 - Average Monthly Income
 
 **Visualizations:**
+
 - Attrition by Department
 - Attrition by Gender
 - Attrition by Overtime
 - Attrition by Age Group
 - Average Monthly Income by Department
 
+**Dashboard Screenshot:**
+
+<!-- HINT: Upload your HR Overview screenshot into the Screenshot folder on GitHub. -->
+
+![HR Overview Dashboard](Screenshot/HR_Overview.png)
+
 ### 2. Demographics and Attrition Dashboard
 
 Focuses on employee demographics and attrition patterns across different workforce categories.
 
 **Key Performance Indicators:**
+
 - Total Employees
 - Average Age
 - Male Employees
@@ -140,6 +149,7 @@ Focuses on employee demographics and attrition patterns across different workfor
 - Average Tenure
 
 **Visualizations:**
+
 - Employee Distribution by Age Group
 - Employee Distribution by Department
 - Employee Distribution by Gender
@@ -147,11 +157,18 @@ Focuses on employee demographics and attrition patterns across different workfor
 - Attrition Rate by Education Field
 - Attrition Rate by Job Role
 
+**Dashboard Screenshot:**
+
+<!-- HINT: Upload your Demographics and Attrition screenshot into the Screenshot folder on GitHub. -->
+
+![Demographics and Attrition Dashboard](Screenshot/Demographics_Attrition.png)
+
 ### 3. Performance and Retention Dashboard
 
 Examines employee performance indicators and job-related factors associated with attrition.
 
 **Key Performance Indicators:**
+
 - Average Job Satisfaction
 - Average Performance Rating
 - Average Job Involvement
@@ -159,17 +176,25 @@ Examines employee performance indicators and job-related factors associated with
 - Overtime Percentage
 
 **Visualizations:**
+
 - Employee Distribution by Performance Rating
 - Attrition Rate by Job Involvement
 - Attrition Rate by Job Satisfaction
 - Attrition Rate by Years at Company
 - Monthly Income vs Performance Rating (Scatter Chart)
 
+**Dashboard Screenshot:**
+
+<!-- HINT: Upload your Performance and Retention screenshot into the Screenshot folder on GitHub. -->
+
+![Performance and Retention Dashboard](Screenshot/Performance_Retention.png)
+
 ### 4. Employee Details and Workforce Insights Dashboard
 
 Provides an employee-level view through a department-based drill-through feature.
 
 **Employee Details Include:**
+
 - Employee Number
 - Age
 - Gender
@@ -183,6 +208,12 @@ Provides an employee-level view through a department-based drill-through feature
 - Attrition Status
 
 Users can navigate from department-level analysis to detailed employee records using the drill-through functionality.
+
+**Dashboard Screenshot:**
+
+<!-- HINT: Upload your Employee Details screenshot into the Screenshot folder on GitHub. -->
+
+![Employee Details Dashboard](Screenshot/Employee_Details.png)
 
 ---
 
@@ -286,14 +317,14 @@ Employee-Attrition-Performance-Analysis/
 ├── Testing/
 │   └── TCS_Employee_Attrition_Unit_Test_Results_and_Defect_Log.xlsx
 │
-├── Screenshots/
+├── Screenshot/
 │   ├── HR_Overview.png
 │   ├── Demographics_Attrition.png
 │   ├── Performance_Retention.png
 │   └── Employee_Details.png
 │
 └── Video/
-    └── Demonstration video hosted on Google Drive
+    └── Project Demonstration Video (Google Drive)
 ```
 
 ---
@@ -312,7 +343,9 @@ The video demonstrates:
 - Department-based drill-through.
 - Employee-level details and insights.
 
-**[Watch the Complete Project Demonstration Video](https://drive.google.com/file/d/1grpJxeSVRuj6BqUvqt7N0CqqF0BSfYYA/view?usp=drive_link)**
+**Watch the Complete Project Demonstration Video:**
+
+[Click Here to Watch the Project Demonstration](https://drive.google.com/file/d/1grpJxeSVRuj6BqUvqt7N0CqqF0BSfYYA/view?usp=drive_link)
 
 Video access is available to anyone with the link.
 
@@ -322,7 +355,7 @@ Video access is available to anyone with the link.
 
 1. Clone or download this GitHub repository.
 2. Open the `Dashboard` folder.
-3. Download `TCS_Employee_Attrition_Performance_Analysis.pbix`.
+3. Download the Power BI `.pbix` file.
 4. Open the PBIX file using Microsoft Power BI Desktop.
 5. Interact with the dashboard using slicers, charts, navigation, and drill-through features.
 
@@ -355,7 +388,7 @@ The project also provides practical experience in data cleaning, analytical thin
 
 ## Author
 
-**Sachin Jitendra Singh**
+**Atul Vijay Sharma**
 
 Bachelor of Science in Information Technology (B.Sc. IT)
 
@@ -364,7 +397,5 @@ GitHub Repository: [Employee Attrition and Performance Analysis](https://github.
 Project Provider: TCS iON
 
 ---
-
-If you find this project useful, consider giving the repository a star!
 
 This project was developed for academic and learning purposes using a publicly available sample HR analytics dataset.
