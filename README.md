@@ -183,8 +183,7 @@ Examines employee performance indicators and job-related factors associated with
 **Dashboard Screenshot:**
 
 <!-- HINT: Upload your Performance and Retention screenshot into the Screenshot folder on GitHub. -->
-
-![Performance and Retention Dashboard](Screenshot/Performance_Retention.png)
+<img width="1300" height="726" alt="Performance_Retention.png" src="https://github.com/user-attachments/assets/94c52ba8-bf02-4a6a-9e0b-eadee740c548" />
 
 ### 4. Employee Details and Workforce Insights Dashboard
 
@@ -209,8 +208,7 @@ Users can navigate from department-level analysis to detailed employee records u
 **Dashboard Screenshot:**
 
 <!-- HINT: Upload your Employee Details screenshot into the Screenshot folder on GitHub. -->
-
-![Employee Details Dashboard](Screenshot/Employee_Details.png)
+<img width="1300" height="726" alt="Employee_Details.png" src="https://github.com/user-attachments/assets/94c52ba8-bf02-4a6a-9e0b-eadee740c548" />
 
 ---
 
