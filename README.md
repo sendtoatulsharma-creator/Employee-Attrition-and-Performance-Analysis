@@ -6,7 +6,7 @@ An interactive, multi-page HR analytics dashboard developed using Microsoft Powe
 
 ---
 
-## 📌 Table of Contents
+## Table of Contents
 
 - [Project Overview](#project-overview)
 - [Project Objectives](#project-objectives)
@@ -26,7 +26,7 @@ An interactive, multi-page HR analytics dashboard developed using Microsoft Powe
 
 ---
 
-## 📖 Project Overview
+## Project Overview
 
 Employee attrition is an important challenge for organizations because employee turnover can affect workforce stability, productivity, recruitment costs, and long-term planning.
 
@@ -46,7 +46,7 @@ The project transforms raw employee data into an interactive Power BI dashboard 
 
 ---
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Analyse overall employee attrition and workforce distribution.
 - Examine employee demographics such as age, gender, department, and marital status.
@@ -58,7 +58,7 @@ The project transforms raw employee data into an interactive Power BI dashboard 
 
 ---
 
-## 📊 Dataset Information
+## Dataset Information
 
 The project uses the IBM HR Analytics Employee Attrition & Performance dataset.
 
@@ -92,7 +92,7 @@ Key activities included:
 
 ---
 
-## 🛠️ Tools and Technologies
+## Tools and Technologies
 
 | Tool / Technology | Purpose |
 |---|---|
@@ -106,7 +106,7 @@ Key activities included:
 
 ---
 
-## 📈 Dashboard Overview
+## Dashboard Overview
 
 The project contains four interactive dashboard pages.
 
@@ -186,7 +186,7 @@ Users can navigate from department-level analysis to detailed employee records u
 
 ---
 
-## 🔍 Interactive Dashboard Features
+## Interactive Dashboard Features
 
 - **Synchronized Slicers:** Department, Gender, Overtime, and Age Group filters are synchronized across the first three dashboard pages.
 - **Cross-Filtering:** Selecting chart elements updates related visualizations.
@@ -198,7 +198,7 @@ Users can navigate from department-level analysis to detailed employee records u
 
 ---
 
-## 💡 Key Analytical Findings
+## Key Analytical Findings
 
 The analysis of the sample dataset highlights the following observations:
 
@@ -214,7 +214,7 @@ These observations describe the sample dataset and should not be interpreted as 
 
 ---
 
-## 🧮 DAX Measures
+## DAX Measures
 
 DAX measures were created to calculate important workforce metrics and analytical indicators.
 
@@ -236,7 +236,7 @@ These measures are used in KPI cards and visualizations throughout the dashboard
 
 ---
 
-## 🧪 Testing and Validation
+## Testing and Validation
 
 The completed Power BI dashboard was tested to verify its functionality and analytical outputs.
 
@@ -266,7 +266,7 @@ The unit test results and defect log are included in the project deliverables.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Employee-Attrition-Performance-Analysis/
@@ -298,7 +298,7 @@ Employee-Attrition-Performance-Analysis/
 
 ---
 
-## 🎥 Project Demonstration Video
+## Project Demonstration Video
 
 The complete project demonstration is available on Google Drive.
 
@@ -312,13 +312,13 @@ The video demonstrates:
 - Department-based drill-through.
 - Employee-level details and insights.
 
-▶ **[Watch the Complete Project Demonstration Video](ADD_YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE)**
+**[Watch the Complete Project Demonstration Video](ADD_YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE)**
 
 Video access is available to anyone with the link.
 
 ---
 
-## 🚀 How to Access the Project
+## How to Access the Project
 
 1. Clone or download this GitHub repository.
 2. Open the `Dashboard` folder.
@@ -330,7 +330,7 @@ Video access is available to anyone with the link.
 
 ---
 
-## 📦 Project Deliverables
+## Project Deliverables
 
 The project includes the following deliverables:
 
@@ -343,7 +343,7 @@ The project includes the following deliverables:
 
 ---
 
-## 📝 Conclusion
+## Conclusion
 
 This project demonstrates the application of data analytics and business intelligence techniques to employee attrition and performance analysis.
 
@@ -353,18 +353,19 @@ The project also provides practical experience in data cleaning, analytical thin
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Sachin Jitendra Singh**
 
 Bachelor of Science in Information Technology (B.Sc. IT)
 
-GitHub Repository: [Employee Attrition and Performance Analysis](https://github.com/Sachin-tool/Employee-Attrition-Performance-Analysis)
+GitHub Repository: [Employee Attrition and Performance Analysis]((https://github.com/sendtoatulsharma-creator/Employee-Attrition-Performance-Analysis
+))
 
 Project Provider: TCS iON
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star!
+If you find this project useful, consider giving the repository a star!
 
 This project was developed for academic and learning purposes using a publicly available sample HR analytics dataset.
